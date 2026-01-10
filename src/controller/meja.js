@@ -35,10 +35,9 @@ const createNewMeja = async (req, res) => {
     // pakai {} karena req itu object
     const {body} = req;
 
-    if (body.nomor_meja || body.kapasitas || body.lokasi || body.status) {
+    if (!body.nomor_meja || !body.kapasitas || !body.lokasi || !body.status) {
         res.status(400).json({
             message: "Request anda tidak lengkap atau salah",
-            serverMessage: error.message
         })
     }
 
@@ -60,7 +59,7 @@ const updateMeja = async (req, res) => {
     const {idmeja} = req.params;
     const {body} = req;
 
-    if (body.nomor_meja || body.kapasitas || body.lokasi || body.status) {
+    if (!body.nomor_meja || !body.kapasitas || !body.lokasi || !body.status) {
         return res.status(400).json({
             message: "Request anda tidak lengkap atau salah",
         })

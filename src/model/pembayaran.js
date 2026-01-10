@@ -13,7 +13,7 @@ const getPembayaran = async (idpembayaran) => {
 
 // const createNewPembayaran = async (body) => {
 //     const hasil = await sql `     INSERT INTO RSVRESTO_PEMBAYARAN (idpembayaran, nama, nomor_telepon, email) 
-//                         VALUES ('${body.idpembayaran}', '${body.nama}', '${body.nomor_telepon}', '${body.email}')`;
+//                         VALUES (${body.idpembayaran}, ${body.nama}, ${body.nomor_telepon}, ${body.email})`;
 //     return hasil;
 // }
 

@@ -13,13 +13,13 @@ const getMeja = async (idmeja) => {
 const createNewMeja = async (body) => {
     const hasil = await sql`    INSERT INTO RSVRESTO_MEJA
                                 (nomor_meja, kapasitas, lokasi, status)
-                                VALUES(${body.nomor_meja}, ${body.kapasitas}, '${body.lokasi}', '${body.status}');`;
+                                VALUES(${body.nomor_meja}, ${body.kapasitas}, ${body.lokasi}, ${body.status});`;
     return hasil;
 }
 
 const updateMeja = async (body, idmeja) => {
     const hasil = await sql`    UPDATE RSVRESTO_MEJA 
-                                SET nomor_meja=${body.nomor_meja}, kapasitas=${body.kapasitas}, lokasi='${body.lokasi}', status='${body.status}'
+                                SET nomor_meja=${body.nomor_meja}, kapasitas=${body.kapasitas}, lokasi=${body.lokasi}, status=${body.status}
                                 WHERE idmeja=${idmeja}; `;
     return hasil;
 }

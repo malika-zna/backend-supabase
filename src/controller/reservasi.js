@@ -35,7 +35,7 @@ const createNewReservasi = async (req, res) => {
     // pakai {} karena req itu object
     const {body} = req;
 
-    if (body.idpelanggan || body.idmeja || body.tanggal_reservasi || body.waktu_mulai || body.waktu_selesai || body.status) {
+    if (!body.idpelanggan || !body.idmeja || !body.tanggal_reservasi || !body.waktu_mulai || !body.waktu_selesai || !body.status) {
         res.status(400).json({
             message: "Request anda tidak lengkap/salah",
             serverMessage: error.message
@@ -60,7 +60,7 @@ const updateReservasi = async (req, res) => {
     const {idreservasi} = req.params;
     const {body} = req;
 
-    if (body.idpelanggan || body.idmeja || body.tanggal_reservasi || body.waktu_mulai || body.waktu_selesai || body.status) {
+    if (!body.idpelanggan || !body.idmeja || !body.tanggal_reservasi || !body.waktu_mulai || !body.waktu_selesai || !body.status) {
         return res.status(400).json({
             message: "Request anda tidak lengkap atau salah",
         })
