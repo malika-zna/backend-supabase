@@ -23,7 +23,10 @@ Project ini menyediakan REST API untuk mengelola sistem reservasi restoran yang 
 
 ### Base URL
 ```
+// jika dijalankan di lokal
 http://localhost:4000
+// atau pakai URL deployment
+https://backend-supabase-lac.vercel.app/
 ```
 
 ### 1. Pelanggan
